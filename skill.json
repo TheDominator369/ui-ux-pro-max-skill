@@ -1,0 +1,12 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "description": "AI-powered design intelligence for UI/UX across web, mobile, and desktop.",
+  "version": "2.15.0",
+  "author": "NextLevelBuilder",
+  "license": "MIT",
+  "homepage": "https://uupm.cc",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "keywords": ["ui", "ux", "design", "design-system", "accessibility", "ai-skill"],
+  "platforms": ["claude", "cursor", "windsurf", "copilot", "kiro", "codex", "gemini", "trae", "opencode", "continue", "antigravity"]
+}
